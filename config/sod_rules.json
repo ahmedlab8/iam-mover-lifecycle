@@ -1,0 +1,7 @@
+[
+  {
+    "id": "SOD-01",
+    "description": "Nobody both requests and approves ad spend",
+    "conflicts": ["ad-spend-requester", "ad-spend-approver"]
+  }
+]

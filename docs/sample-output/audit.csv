@@ -1,0 +1,14 @@
+ts,event_id,employee_id,action,entitlement,system,reason,approver,actor
+2026-12-04T09:00:00+00:00,HR-2026-1187,E1042,REVOKE,commission-reports,Power BI,"Sales-only access, not part of the Marketing role",policy,mover-workflow
+2026-12-04T09:00:00+00:00,HR-2026-1187,E1042,REVOKE,salesforce,Salesforce,"Sales-only access, not part of the Marketing role",policy,mover-workflow
+2026-12-04T09:00:00+00:00,HR-2026-1187,E1042,REVOKE,salesforce-admin,Salesforce,ad-hoc access not carried over by the new manager,policy,mover-workflow
+2026-12-04T09:00:00+00:00,HR-2026-1187,E1042,SCHEDULE_REVOKE,crm-sales-group,Entra ID,transition window until 2026-12-15,policy,mover-workflow
+2026-12-04T09:00:00+00:00,HR-2026-1187,E1042,SCHEDULE_REVOKE,sales-shared-drive,SharePoint,transition window until 2026-12-15,policy,mover-workflow
+2026-12-04T09:00:00+00:00,HR-2026-1187,E1042,ATTRIBUTE_UPDATE,-,,"department Sales -> Marketing, manager tom.briggs -> priya.raman",hr-feed,mover-workflow
+2026-12-04T09:00:00+00:00,HR-2026-1187,E1042,GRANT,hubspot,HubSpot,Marketing role access,priya.raman,mover-workflow
+2026-12-04T09:00:00+00:00,HR-2026-1187,E1042,GRANT,adobe-cc,Adobe,Marketing role access,priya.raman,mover-workflow
+2026-12-04T09:00:00+00:00,HR-2026-1187,E1042,GRANT,canva,Canva,Marketing role access,priya.raman,mover-workflow
+2026-12-04T09:00:00+00:00,HR-2026-1187,E1042,GRANT,marketing-shared-drive,SharePoint,Marketing role access,priya.raman,mover-workflow
+2026-12-04T09:00:00+00:00,HR-2026-1187,E1042,GRANT,web-analytics,Google Analytics 4,Marketing role access,priya.raman,mover-workflow
+2026-12-04T09:00:00+00:00,HR-2026-1187,E1042,GRANT,ad-spend-requester,Google Ads,Marketing role access,priya.raman,mover-workflow
+2026-12-04T09:00:00+00:00,HR-2026-1203,E2210,BLOCKED_SOD,ad-spend-requester + ad-spend-approver,,SOD-01: Nobody both requests and approves ad spend (ad-spend-requester + ad-spend-approver),priya.raman,mover-workflow

@@ -1,0 +1,17 @@
+[
+  {
+    "user_id": "E1042", "username": "dana.whitfield", "display_name": "Dana Whitfield",
+    "department": "Sales", "manager": "tom.briggs",
+    "entitlements": ["email", "slack", "vpn", "hr-portal", "salesforce", "crm-sales-group", "commission-reports", "sales-shared-drive", "salesforce-admin"]
+  },
+  {
+    "user_id": "E2210", "username": "marcus.hale", "display_name": "Marcus Hale",
+    "department": "Sales", "manager": "tom.briggs",
+    "entitlements": ["email", "slack", "vpn", "hr-portal", "salesforce", "crm-sales-group", "commission-reports", "sales-shared-drive", "ad-spend-approver"]
+  },
+  {
+    "user_id": "E3001", "username": "sam.ortiz", "display_name": "Sam Ortiz",
+    "department": "Marketing", "manager": "priya.raman",
+    "entitlements": ["email", "slack", "vpn", "hr-portal", "hubspot", "adobe-cc", "canva", "marketing-shared-drive", "web-analytics", "ad-spend-requester"]
+  }
+]

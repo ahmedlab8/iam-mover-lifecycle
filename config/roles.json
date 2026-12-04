@@ -1,0 +1,28 @@
+{
+  "birthright": ["email", "slack", "vpn", "hr-portal"],
+  "departments": {
+    "Sales": ["salesforce", "crm-sales-group", "commission-reports", "sales-shared-drive"],
+    "Marketing": ["hubspot", "adobe-cc", "canva", "marketing-shared-drive", "web-analytics", "ad-spend-requester"],
+    "Finance": ["netsuite", "finance-shared-drive"]
+  },
+  "entitlements": {
+    "email":                  {"name": "Mailbox",                    "system": "Exchange Online",    "group_id": "grp-bir-email"},
+    "slack":                  {"name": "Workspace member",           "system": "Slack",              "group_id": "grp-bir-slack"},
+    "vpn":                    {"name": "Remote access",              "system": "GlobalProtect VPN",  "group_id": "grp-bir-vpn"},
+    "hr-portal":              {"name": "Employee self-service",      "system": "Workday",            "group_id": "grp-bir-workday"},
+    "salesforce":             {"name": "Sales Cloud user",           "system": "Salesforce",         "group_id": "grp-sales-salesforce"},
+    "crm-sales-group":        {"name": "SG-CRM-Sales",               "system": "Entra ID",           "group_id": "grp-sales-crm", "transition_ok": true},
+    "commission-reports":     {"name": "Commission reports",         "system": "Power BI",           "group_id": "grp-sales-commission", "sensitive": true},
+    "sales-shared-drive":     {"name": "Sales shared drive",         "system": "SharePoint",         "group_id": "grp-sales-drive", "transition_ok": true},
+    "hubspot":                {"name": "Marketing Hub user",         "system": "HubSpot",            "group_id": "grp-mkt-hubspot"},
+    "adobe-cc":               {"name": "Creative Cloud",             "system": "Adobe",              "group_id": "grp-mkt-adobe"},
+    "canva":                  {"name": "Canva Teams member",         "system": "Canva",              "group_id": "grp-mkt-canva"},
+    "marketing-shared-drive": {"name": "Marketing shared drive",     "system": "SharePoint",         "group_id": "grp-mkt-drive"},
+    "web-analytics":          {"name": "Analytics viewer",           "system": "Google Analytics 4", "group_id": "grp-mkt-analytics"},
+    "ad-spend-requester":     {"name": "Request ad spend",           "system": "Google Ads",         "group_id": "grp-mkt-ads-request", "sensitive": true},
+    "netsuite":               {"name": "NetSuite user",              "system": "NetSuite",           "group_id": "grp-fin-netsuite", "sensitive": true},
+    "finance-shared-drive":   {"name": "Finance shared drive",       "system": "SharePoint",         "group_id": "grp-fin-drive"},
+    "ad-spend-approver":      {"name": "Approve ad spend",           "system": "Google Ads",         "group_id": "grp-adhoc-ads-approve", "sensitive": true},
+    "salesforce-admin":       {"name": "System administrator",       "system": "Salesforce",         "group_id": "grp-adhoc-sf-admin", "sensitive": true}
+  }
+}

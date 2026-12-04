@@ -1,0 +1,22 @@
+[
+  {
+    "event_id": "HR-2026-1187",
+    "employee_id": "E1042",
+    "from_department": "Sales",
+    "to_department": "Marketing",
+    "manager": "priya.raman",
+    "effective_date": "2026-12-01",
+    "transition_days": 14,
+    "reason": "Internal transfer"
+  },
+  {
+    "event_id": "HR-2026-1203",
+    "employee_id": "E2210",
+    "from_department": "Sales",
+    "to_department": "Marketing",
+    "manager": "priya.raman",
+    "effective_date": "2026-12-02",
+    "transition_days": 0,
+    "reason": "Internal transfer"
+  }
+]
